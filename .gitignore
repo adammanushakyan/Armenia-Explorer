@@ -1,4 +1,18 @@
-venv/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Private Telegram token
 private/
+config.py
+
+# IDE
+.idea/
+.vscode/
+
+# Temporary files
+*.log
+tempCodeRunnerFile.py
